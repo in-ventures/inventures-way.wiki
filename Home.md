@@ -1,1 +1,4 @@
-Welcome to the inventures-way wiki!
+- Problema del SW de gatsby-plugin-online, cacheando las page-data.json 
+- Problema de los SVG con sombra en Safari se ve pixeleado
+- Ordenar etiquetas en `<Head>` para que los metadatos puedan ser leídos por los previsualizadores.
+- Al ocupar gatsby-source-s3, definir `GATSBY_CONCURRENT_DOWNLOAD` para limitar las solicitudes a S3 y evitar que arroje errores al descargar las imágenes
